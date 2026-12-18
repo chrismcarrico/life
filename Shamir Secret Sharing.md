@@ -1,0 +1,7 @@
+> Shamir's secret sharing (SSS) is a form of secret sharing, in which a secret is divided into parts, giving each participant its own unique part, where some of the parts or all of them are needed in order to reconstruct the secret. Counting on all participants to combine together the secret might be impractical, and therefore sometimes the threshold scheme is used where any k of the parts are sufficient to reconstruct the original secret.
+>
+> Shamir's secret sharing is used to safeguard cryptographic keys. These parts are used to reconstruct the original secret. To unlock the secret via Shamir's secret sharing, a minimum number of parts, known as the threshold, are required. The secret is unrecoverable without the minimum number of parts.
+>
+> In this scheme, the secret is divided into n shares, and any k of those shares (where k ≤ n) are enough to reconstruct the secret via polynomial interpolation, but any k−1 or fewer shares reveal absolutely no information about the secret. This is achieved by constructing a random polynomial of degree k−1 with the secret as its constant term, then distributing points on that polynomial as the shares. It was devised in 1979 by Adi Shamir. It is a form of secret sharing, where the secret is distributed among all the participants, each of whom hold a share of the secret. In this scheme, the secret can only be reconstructed when a sufficient number of shares are combined together; individual shares are of no use on their own.
+>
+> [Wikipedia](https://en.wikipedia.org/wiki/Shamir%27s_secret_sharing)

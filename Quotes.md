@@ -1,0 +1,28 @@
+- "Why shoot an arrow when you can shoot an archer" - Shawn Sloan on BMD
+- "DevSecStops" -  David Lucia on DevSecOps
+- "There are no ugly, thin women" - Alan Jacobs
+- "...I have a dog" - Dennis Mays to David Lucia on over explaining as training a dog
+- "Either come back with your shield or on it" -David Lucia on the DIA pitch
+- "This is fucking awesome" -GEN Paul LaCamera on Deep Sentry
+- "Be polite, be professional, but have a plan to kill everybody you meet." - James Mattis
+- "There are cathedrals everywhere for those with eyes to see them" - Henri Matisse
+- "The rocket will free man from his remaining chains, the chains of gravity which still tie him to this planet. It will open to him the gates of heaven" -Wernber von Braun
+- "I give the fight up: let there be an end, a privacy, an obscure nook for me. I want to be forgotten even by God." -Robert Browning
+- "Nothing. I keep other people awake at night" - James Mattis after being asked what keeps him awake at night
+- "Every positive integer was one of (Ramanujan's) personal friends."  - John Edensor Littlewood on Srinivasa Ramanujan
+- "America's real safety net is drugs, alcohol, cheap food, and free porn" -Henry Rollins
+- "The problem of humanity is the following: we have paleolithic emotions, medieval institutions, and god-like technology." -E.O. Wilson
+- "Tupac was one of the biggest thugs I know and he always wore his seat belt" -Ice Cube
+- "You can always become a pickle, but you can never go back to being a cucumber" -Steve-o
+- "A beggar's mistake harms no one but the beggar. A king's mistake, however, harms everyone but the king" -R. Scott Bakker
+- "Too often we enjoy the comfort of opinion without the discomfort of thought" -John F. Kennedy
+- "Being a TM is easy. Just don't do it" -Alan Jacobs on ignoring TM roles
+- "You've showed me I'm not an addict. But I didn't get any work done. I'd get up in the morning and stare at a blank piece of paper. I'd have no ideas, just like an ordinary person. You've set mathematics back a month." -[[Paul Erdős|Paul Erdos]] on winning a bet after abstaining from amphetamines for a month
+- "Amazon is a server company that sells cheap Chinese crap on the side" -Reddit User
+- “They give birth astride of a grave, the light gleams an instant, then it's night once more.” -Samuel Beckett, Waiting for Godot
+- "Remember, Caesar, thou art mortal" -Ancient Roman Tradition
+- "Grief is the price we pay for love. It would be sad if it wasn't sad." -Jimmy Carr
+- "Don't give the bitch the benefits of the doubt; Doubt the benefits of that bitch" -Unknown
+- "Oh no lieutenants down. The only guy who knows how to spell Geneva just died. Cowabonga" -Fat Electrician
+- "I do not love the bright sword for it's sharpness, nor the arrow for it's swiftness, nor the warrior for his glory. I only love that which they defend." -JRR Tolkien
+- "A good mathematician proves theorems, great mathematicians make conjectures, the greatest mathematicians write definitions" -[[3Blue1Brown]]
